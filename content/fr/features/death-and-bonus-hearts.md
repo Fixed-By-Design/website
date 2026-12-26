@@ -38,7 +38,7 @@ Vous gardez également 50 % de votre expérience.
 
 Les cœurs bonus.
 
-Un breuvage des marées, préparé avec une potion épaisse et un cœur de la mer, ajoute durablement un cœur à votre vie maximale et vous soigne entièrement. Vous pouvez en cumuler cinq, pour vingt-deux cœurs au total.
+Un breuvage des marées, préparé avec une potion épaisse et un cœur de la mer, ajoute durablement un cœur à votre vie maximale et vous soigne entièrement. Vous pouvez en cumuler cinq, pour quinze cœurs au total.
 
 Chaque mort remet ce bonus à zéro.
 
@@ -54,7 +54,7 @@ Il ne se passe rien. La potion n’est pas consommée, aucun message ne s’affi
 
 ## Versions jetables et persistantes
 
-Le breuvage existe en versions jetable et persistante, ainsi qu’en flèches des marées. L’effet donne un cœur au joueur touché : vous pouvez donc offrir des cœurs à vos coéquipiers, ou les leur tirer dessus.
+Le breuvage existe en versions jetable et persistante, ainsi qu’en flèches des marées. L’effet donne un cœur au joueur touché : vous pouvez donc offrir des cœurs à vos coéquipiers, ou les leur tirer dessus. Un nuage persistant donne un seul cœur par joueur.
 
 ## Configuration du serveur
 

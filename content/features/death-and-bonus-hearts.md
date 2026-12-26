@@ -38,7 +38,7 @@ You also keep 50% of the experience you had.
 
 Bonus hearts.
 
-A Tidal Draught, brewed from a Thick Potion and a Heart of the Sea, permanently adds one heart to your maximum health and heals you to full. You can stack five of them, for twenty-two hearts total.
+A Tidal Draught, brewed from a Thick Potion and a Heart of the Sea, permanently adds one heart to your maximum health and heals you to full. You can stack five of them, for fifteen hearts total.
 
 Every death resets that to zero.
 
@@ -54,7 +54,7 @@ Nothing happens. The potion is not consumed, no message is shown, and the bonus 
 
 ## Splash and lingering
 
-Splash and Lingering Tidal Draughts exist, and so do Arrows of the Tides. Because the effect grants a heart to any player it lands on, you can hand bonus hearts to teammates. Or shoot them at someone.
+Splash and Lingering Tidal Draughts exist, and so do Arrows of the Tides. Because the effect grants a heart to any player it lands on, you can hand bonus hearts to teammates. Or shoot them at someone. A lingering cloud gives each player one heart at most.
 
 ## Server configuration
 
