@@ -22,11 +22,11 @@ interface DiagramCopy {
   explore?: string
   share?: string
   holders?: string
-  charge?: string
-  launch?: string
   glide?: string
-  boost?: string
-  range?: string
+  beat?: string
+  rise?: string
+  settle?: string
+  recovery?: string
   keep?: string
   keepText?: string
   drop?: string
@@ -84,12 +84,12 @@ const copy = computed<DiagramCopy>(() => {
       holders: french ? 'Chaque porteur voit les mêmes cartes et le même repère' : 'Every holder sees the same maps and marker',
     },
     'elytra': {
-      title: french ? 'Le cycle du vol sans fusées' : 'The rocket-free flight loop',
-      charge: french ? 'Chargez dans la fumée' : 'Charge in the smoke',
-      launch: french ? 'Relâchez pour décoller' : 'Release to launch',
-      glide: french ? 'Planez au-dessus des foyers' : 'Glide above hearths',
-      boost: french ? 'Dépensez une charge Cheminée' : 'Spend a Smokestack charge',
-      range: french ? 'Portée maximale d’un foyer : 34 blocs' : 'Maximum hearth range: 34 blocks',
+      title: french ? 'Un battement d’ailes dans l’End' : 'One wingbeat in the End',
+      glide: french ? 'Planez' : 'Glide',
+      beat: french ? 'Appuyez sur Espace' : 'Press Space',
+      rise: french ? 'Montez de deux blocs' : 'Rise two blocks',
+      settle: french ? 'Laissez les ailes revenir' : 'Let the wings settle',
+      recovery: french ? 'Prochain battement après 1,2 seconde' : 'Next beat after 1.2 seconds',
     },
     'death': {
       title: french ? 'Ce qui se passe à la mort' : 'What happens when you die',
@@ -316,35 +316,31 @@ const railSpeeds = ['40 b/s', '20 b/s', '10 b/s', '5 b/s']
       <div class="grid gap-3 sm:grid-cols-4">
         <div class="diagram-card text-center">
           <UIcon
-            name="i-lucide-flame"
-            class="mx-auto mb-2 size-8 text-orange-400"
-          />{{ copy.charge }}
+            name="i-lucide-feather"
+            class="mx-auto mb-2 block size-8 text-sky-300"
+          />{{ copy.glide }}
+        </div>
+        <div class="diagram-card text-center">
+          <UIcon
+            name="i-lucide-chevrons-down"
+            class="mx-auto mb-2 block size-8 text-primary"
+          />{{ copy.beat }}
         </div>
         <div class="diagram-card text-center">
           <UIcon
             name="i-lucide-arrow-up"
-            class="mx-auto mb-2 size-8 text-primary"
-          />{{ copy.launch }}
+            class="mx-auto mb-2 block size-8 text-primary"
+          />{{ copy.rise }}
         </div>
         <div class="diagram-card text-center">
           <UIcon
-            name="i-lucide-feather"
-            class="mx-auto mb-2 size-8 text-sky-300"
-          />{{ copy.glide }}
+            name="i-lucide-wind"
+            class="mx-auto mb-2 block size-8 text-sky-300"
+          />{{ copy.settle }}
         </div>
-        <div class="diagram-card text-center">
-          <img
-            src="/media/wiki/textures/smokestack-charge.png"
-            alt=""
-            class="pixel-art mx-auto mb-2 size-8"
-          >{{ copy.boost }}
-        </div>
-      </div>
-      <div class="mx-auto flex max-w-xl items-center gap-3 text-xs text-muted">
-        <span>0</span><span class="h-2 flex-1 rounded-full bg-gradient-to-r from-orange-500 via-gold-400 to-sky-400" /><span>34</span>
       </div>
       <p class="text-center text-xs text-muted">
-        {{ copy.range }}
+        {{ copy.recovery }}
       </p>
     </div>
 

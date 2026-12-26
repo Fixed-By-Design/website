@@ -11,7 +11,7 @@ vanilla: "Les boussoles liées à une magnétite indiquent un bloc choisi. Elles
 problem: "Un serveur peut avoir besoin de trajets occasionnels entre des lieux établis, tout en gardant un intérêt au transport quotidien et aux infrastructures construites."
 solution: "Chargez une boussole liée avec une étoile du Nether sur une enclume, puis activez une plateforme correspondante. Chaque joueur choisit de rejoindre le groupe et garde sa position relative à l’arrivée. Le matériau détermine la portée, le temps de préparation et le transport des créatures ou des montures."
 tags: [teleportation, lodestone, compass, multiplayer, villagers, mounts]
-related: [map-book, campfire-elytra-flight]
+related: [map-book, elytra-wingbeats]
 wiki: [/wiki/teleportation]
 decisions: [/design/why-teleportation-uses-nether-stars]
 details:

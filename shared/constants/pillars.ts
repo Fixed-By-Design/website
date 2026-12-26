@@ -19,8 +19,8 @@ export const PILLAR_DEFINITIONS: PillarDefinition[] = [
   {
     id: 'exploration-navigation',
     label: 'Exploration & Navigation',
-    summary: 'Flight runs on campfires you built, and the map becomes an atlas a whole server can edit.',
-    examples: ['Campfire flight', 'Map Book', 'Shared cartography', 'Reworked fishing'],
+    summary: 'Elytra beat their wings only in the End, and the map becomes an atlas a whole server can edit.',
+    examples: ['Elytra wingbeats', 'Map Book', 'Shared cartography', 'Reworked fishing'],
     category: 'maps-navigation',
   },
   {

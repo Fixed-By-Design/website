@@ -38,7 +38,7 @@ La progression est linéaire, sans mur à franchir. Chaque centaine de blocs par
 
 ## L’effet sur un serveur
 
-Les abords du point d’apparition restent plus intacts parce qu’y miner rapporte moins. Routes, rails et couloirs de vol valent la peine d’être construits : l’intérêt du voyage se mesure maintenant en diamants, pas seulement en paysages.
+Les abords du point d’apparition restent plus intacts parce qu’y miner rapporte moins. Routes et rails valent la peine d’être construits : l’intérêt du voyage se mesure maintenant en diamants, pas seulement en paysages.
 
 Le monde partagé prend aussi une forme : une zone proche où construire, une zone intermédiaire où miner et une zone lointaine qui mérite une expédition.
 

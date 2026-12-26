@@ -59,6 +59,8 @@ export default defineNuxtConfig({
     '/design/**': { isr: 3600 },
     '/changelog': { isr: 3600 },
     '/dashboard/**': { ssr: false, robots: false },
+    '/features/campfire-elytra-flight': { redirect: { to: '/features/elytra-wingbeats', statusCode: 301 } },
+    '/fr/features/campfire-elytra-flight': { redirect: { to: '/fr/features/elytra-wingbeats', statusCode: 301 } },
   },
 
   compatibilityDate: '2026-08-25',
