@@ -3,8 +3,12 @@ title: Why rockets no longer power elytra
 summary: Rocket-powered flight removes route planning, terrain and every competing transportation system at once. Campfire flight puts the cost back on the ground, where you can build against it.
 decidedOn: "2026-05-02"
 systems: [elytra, exploration, transportation]
-features: [campfire-elytra-flight, copper-rails, minecart-trains]
+features: [elytra-wingbeats, copper-rails, minecart-trains]
 ---
+
+::note
+Rockets still give no thrust, but campfires no longer replace them. See [why elytra beat their wings in the End](/design/why-elytra-beat-their-wings-in-the-end). The text below is kept as it was decided.
+::
 
 ## Problem
 
@@ -43,6 +47,8 @@ Flight sessions were observed to consist of a single input held for the duration
 **Ground-based launch and lift.** Flight is powered by structures you build in the world. Campfires already produce a visible column of smoke that reads as lift, already exist in every world, and are cheap enough to place along a route.
 
 ## Decision
+
+This one was not invented here. [Aileron](https://github.com/LodestarMC/Aileron) by ryanhcode and Violunae, and its Fabric rewrite [Eleron](https://codeberg.org/sindercube/eleron) by sindercube, had already reached the ground-based answer and implemented it well. Fixed by Design ports that design rather than reinventing a worse version of it, and relicensed Exploration Reloaded to LGPL-3.0-only in order to carry the code honestly.
 
 Firework rockets give **zero thrust** while gliding. They still exist and still work as fireworks.
 

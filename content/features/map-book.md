@@ -12,7 +12,7 @@ vanilla: Maps are single items. Covering any real distance means a chest of them
 problem: Cartography is one of the best systems in Minecraft and almost nobody uses it past the first map, because the inventory cost grows faster than the usefulness. Shared exploration in particular has no answer at all.
 solution: The Map Book is one item holding many maps, opening as a pannable and zoomable full-screen atlas drawn in world coordinates. Two books can share an id, so several players read and edit the same atlas, with markers and holder positions synced live.
 tags: [maps, navigation, cartography, multiplayer, atlas]
-related: [campfire-elytra-flight]
+related: [elytra-wingbeats]
 wiki: [/wiki/map-book]
 details:
   - label: Crafting

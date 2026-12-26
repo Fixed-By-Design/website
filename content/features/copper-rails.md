@@ -45,9 +45,11 @@ Copper rails do not push your cart. You still need a powered rail, a slope, or a
 
 Copper rails weather roughly four times faster than a copper block: each random tick rolls the degradation up to four times, stopping early once the tier advances. A line you lay and forget will slow down.
 
+Traffic is the maintenance. Every cart that rolls over a rail has a small chance to scrape one stage off, so a busy line looks after itself.
+
 Oxidized rails stop random-ticking entirely, so a fully decayed line costs the server nothing to keep around.
 
-Honeycomb waxes a rail in place, exactly like a copper block, and an axe both de-waxes and steps oxidation back one tier. Waxed rails never advance.
+Honeycomb waxes a rail in place, exactly like a copper block, and an axe both de-waxes and steps oxidation back one tier. Waxed rails never advance, and traffic never polishes them. To keep a slow section slow, let it age and wax it.
 
 ::tip
 There are no recipes for exposed, weathered or oxidized rails. The only way to get them is to let copper rails weather or to scrape a waxed one, so decayed track cannot be crafted directly.
@@ -67,4 +69,4 @@ The 1.21.2 improved minecart movement is forced on in every world, with no exper
 - Leaving the track on a gentle launch preserves horizontal momentum entirely, so a copper-rail jump clears the gap
 - Landing off-rail uses real block friction, so carts slide on ice and grip on stone
 - A cart with passengers zeroes fall damage for itself and everyone in it
-- Powered and activator rails hard-brake non-furnace carts back to 8 b/s, which is how you build a station
+- Lit powered rails push carts up to the speed of the copper line around them, and unpowered ones brake
