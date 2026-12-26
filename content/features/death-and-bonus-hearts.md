@@ -54,7 +54,7 @@ Nothing happens. The potion is not consumed, no message is shown, and the bonus 
 
 ## Splash and lingering
 
-Splash and Lingering Tidal Draughts exist, and so do Arrows of the Tides. Because the effect grants a heart to any player it lands on, you can hand bonus hearts to teammates. Or shoot them at someone. A lingering cloud gives each player one heart at most.
+Splash and Lingering Tidal Draughts exist, and so do Arrows of the Tides. Because the effect grants a heart to any player it lands on, you can hand bonus hearts to teammates. Or shoot them at someone. A lingering cloud gives each player one heart at most, and one lingering draught crafts a single arrow.
 
 ## Server configuration
 

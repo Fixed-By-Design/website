@@ -54,7 +54,7 @@ Il ne se passe rien. La potion n’est pas consommée, aucun message ne s’affi
 
 ## Versions jetables et persistantes
 
-Le breuvage existe en versions jetable et persistante, ainsi qu’en flèches des marées. L’effet donne un cœur au joueur touché : vous pouvez donc offrir des cœurs à vos coéquipiers, ou les leur tirer dessus. Un nuage persistant donne un seul cœur par joueur.
+Le breuvage existe en versions jetable et persistante, ainsi qu’en flèches des marées. L’effet donne un cœur au joueur touché : vous pouvez donc offrir des cœurs à vos coéquipiers, ou les leur tirer dessus. Un nuage persistant donne un seul cœur par joueur, et une potion persistante ne fabrique qu’une flèche.
 
 ## Configuration du serveur
 
