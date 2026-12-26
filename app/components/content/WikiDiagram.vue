@@ -108,7 +108,7 @@ const copy = computed<DiagramCopy>(() => {
       consist: french ? 'Locomotive' : 'Locomotive',
       carriage: french ? 'Wagon' : 'Carriage',
       passenger: french ? 'Passagers' : 'Passengers',
-      coupling: french ? 'Accroupi + clic droit pour atteler' : 'Sneak + right-click to couple',
+      coupling: french ? 'Les wagonnets s’attellent tout seuls derrière la locomotive' : 'Carts couple on their own behind the locomotive',
     },
     'world-progression': {
       title: french ? 'Densité des minerais selon la distance au point d’apparition' : 'Ore density by distance from world spawn',
