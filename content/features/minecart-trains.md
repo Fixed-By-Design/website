@@ -70,7 +70,7 @@ A chain stretched beyond six blocks snaps and drops. Breaking a cart frees both 
 
 Off the rails, any car that leaves the track and everything behind it switch to a yaw-aligned drag at the locomotive's speed, so a derailment stays in formation instead of exploding into eight directions.
 
-Couplings are saved with the carts, so trains and parked carts survive world reloads. Going through a portal uncouples the train deliberately, force-loading chunks so the cars are not lost.
+Couplings are saved with the carts, so trains and parked carts survive world reloads. They also cross portals whole, as long as rails carry on from the other side.
 
 ## Dispenser Minecart
 
