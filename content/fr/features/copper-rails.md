@@ -45,9 +45,11 @@ Les rails en cuivre ne propulsent pas le wagonnet. Un rail de propulsion, une pe
 
 Les rails s’oxydent environ quatre fois plus vite qu’un bloc de cuivre : chaque tick aléatoire tente jusqu’à quatre fois de faire progresser l’oxydation et s’arrête dès qu’un palier est franchi. Une voie abandonnée ralentit.
 
+Le trafic fait l’entretien. Chaque wagonnet qui passe a une petite chance de retirer un cran d’oxydation : une ligne fréquentée se maintient toute seule.
+
 Les rails totalement oxydés ne reçoivent plus de ticks aléatoires. Une ligne entièrement dégradée ne coûte donc rien au serveur à ce titre.
 
-Un rayon de miel fige l’état du rail comme celui d’un bloc de cuivre. Une hache retire la cire ou fait reculer l’oxydation d’un cran. Les rails cirés ne vieillissent plus.
+Un rayon de miel fige l’état du rail comme celui d’un bloc de cuivre. Une hache retire la cire ou fait reculer l’oxydation d’un cran. Les rails cirés ne vieillissent plus et le trafic ne les polit plus. Pour garder une section lente, laissez-la vieillir puis cirez-la.
 
 ::tip
 Aucune recette ne produit directement de rails exposés, érodés ou oxydés. Il faut laisser vieillir le cuivre ou gratter un rail ciré.
@@ -67,4 +69,4 @@ Les déplacements améliorés des wagonnets de la version 1.21.2 sont activés d
 - Un départ sur un tremplin doux conserve tout l’élan horizontal pour franchir un espace.
 - Un atterrissage hors rails utilise le frottement réel des blocs : glisse sur la glace, adhérence sur la pierre.
 - Un wagonnet avec passagers annule ses dégâts de chute et ceux de ses occupants.
-- Les rails de propulsion et d’activation freinent les wagonnets sans fourneau jusqu’à 8 blocs/s, ce qui permet de construire des gares.
+- Un rail de propulsion alimenté pousse les wagonnets jusqu’à la vitesse de la ligne en cuivre qui l’entoure ; non alimenté, il freine.
