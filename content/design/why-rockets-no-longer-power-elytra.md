@@ -3,8 +3,12 @@ title: Why rockets no longer power elytra
 summary: Rocket-powered flight removes route planning, terrain and every competing transportation system at once. Campfire flight puts the cost back on the ground, where you can build against it.
 decidedOn: "2026-05-02"
 systems: [elytra, exploration, transportation]
-features: [campfire-elytra-flight, copper-rails, minecart-trains]
+features: [elytra-wingbeats, copper-rails, minecart-trains]
 ---
+
+::note
+Rockets still give no thrust, but campfires no longer replace them. See [why elytra beat their wings in the End](/design/why-elytra-beat-their-wings-in-the-end). The text below is kept as it was decided.
+::
 
 ## Problem
 

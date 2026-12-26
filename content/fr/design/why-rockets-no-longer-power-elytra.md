@@ -3,8 +3,12 @@ title: "Pourquoi les fusées ne propulsent plus les élytres"
 summary: "Le vol à fusées efface les itinéraires, le relief et les autres transports. Les feux de camp ramènent le coût au sol, là où l’on peut construire."
 decidedOn: "2026-05-02"
 systems: ["Élytres", "Exploration", "Transport"]
-features: [campfire-elytra-flight, copper-rails, minecart-trains]
+features: [elytra-wingbeats, copper-rails, minecart-trains]
 ---
+
+::note
+Les fusées ne donnent toujours aucune poussée, mais les feux de camp ne les remplacent plus. Voir [pourquoi les élytres battent des ailes dans l’End](/design/why-elytra-beat-their-wings-in-the-end). Le texte ci-dessous reste tel qu’il a été décidé.
+::
 
 ## Problème
 

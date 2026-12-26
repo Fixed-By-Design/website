@@ -11,7 +11,7 @@ vanilla: Lodestone compasses point towards a chosen block. They do not provide a
 problem: A server can benefit from occasional long journeys between established places while keeping everyday travel and built infrastructure useful.
 solution: Charge a linked compass with one Nether Star at an anvil, then activate a matching platform. Each player joins explicitly and keeps their relative position on arrival. Materials control reach, preparation time and transport of creatures and ridden mounts.
 tags: [teleportation, lodestone, compass, multiplayer, villagers, mounts]
-related: [map-book, campfire-elytra-flight]
+related: [map-book, elytra-wingbeats]
 wiki: [/wiki/teleportation]
 decisions: [why-teleportation-uses-nether-stars]
 details:

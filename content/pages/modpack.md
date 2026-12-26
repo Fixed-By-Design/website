@@ -58,7 +58,7 @@ The wiki page [Bundled Mods](/wiki/bundled-mods) goes through the ones that chan
 
 Two projects are not bundled here but are part of why the pack looks the way it does.
 
-**[Aileron](https://github.com/LodestarMC/Aileron)** by ryanhcode and Violunae, and **[Eleron](https://codeberg.org/sindercube/eleron)** by sindercube, are elytra overhauls licensed LGPL-3.0-only. Exploration Reloaded's campfire flight is a port of their design and, in places, their code. Exploration Reloaded is LGPL-3.0-only specifically so it can carry that. Both are excellent on their own and worth installing outside this pack.
+**[Aileron](https://github.com/LodestarMC/Aileron)** by ryanhcode and Violunae, and **[Eleron](https://codeberg.org/sindercube/eleron)** by sindercube, are elytra overhauls licensed LGPL-3.0-only. Exploration Reloaded's first elytra rework was a port of their design and, in places, their code, and Cloudskipper still comes from it. Exploration Reloaded is LGPL-3.0-only specifically so it can carry that. Both are excellent on their own and worth installing outside this pack.
 
 **[Fixed Minecraft](https://github.com/GreenJAB/fixed-minecraft)** by green_jab is the MIT-licensed project several exploration systems were originally derived from, used with permission.
 

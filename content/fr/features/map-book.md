@@ -12,7 +12,7 @@ vanilla: "Chaque carte est un objet. Couvrir une vraie distance demande un coffr
 problem: "La cartographie est l’un des meilleurs systèmes de Minecraft, mais peu de joueurs dépassent la première carte : son coût en inventaire augmente plus vite que son utilité. L’exploration partagée n’a aucune solution satisfaisante."
 solution: "Le livre de cartes rassemble plusieurs cartes dans un atlas plein écran, déplaçable et zoomable, aligné sur les coordonnées du monde. Deux livres peuvent partager un identifiant : plusieurs joueurs lisent et modifient le même atlas, avec des repères et des positions synchronisés en direct."
 tags: [maps, navigation, cartography, multiplayer, atlas]
-related: [campfire-elytra-flight]
+related: [elytra-wingbeats]
 wiki: [/wiki/map-book]
 details:
   - label: "Fabrication"

@@ -58,7 +58,7 @@ La page [Mods inclus](/wiki/bundled-mods) détaille ceux qui modifient le jeu, l
 
 Deux projets ne sont pas inclus directement, mais ont contribué à la forme du pack.
 
-**[Aileron](https://github.com/LodestarMC/Aileron)**, par ryanhcode et Violunae, et **[Eleron](https://codeberg.org/sindercube/eleron)**, par sindercube, sont des refontes des élytres sous licence LGPL-3.0-only. Le vol par feux de camp d’Exploration Reloaded reprend leur conception et une partie de leur code. Exploration Reloaded utilise cette licence précisément pour pouvoir l’inclure. Les deux mods méritent d’être essayés seuls.
+**[Aileron](https://github.com/LodestarMC/Aileron)**, par ryanhcode et Violunae, et **[Eleron](https://codeberg.org/sindercube/eleron)**, par sindercube, sont des refontes des élytres sous licence LGPL-3.0-only. La première refonte des élytres d’Exploration Reloaded reprenait leur conception et une partie de leur code, et Effleure-nuages en vient toujours. Exploration Reloaded utilise cette licence précisément pour pouvoir l’inclure. Les deux mods méritent d’être essayés seuls.
 
 **[Fixed Minecraft](https://github.com/GreenJAB/fixed-minecraft)**, par green_jab, est un projet sous licence MIT dont plusieurs systèmes d’exploration dérivent, avec autorisation.
 

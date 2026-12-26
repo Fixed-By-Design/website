@@ -38,7 +38,7 @@ The ramp is linear, so there is no wall to hit. Every hundred blocks you move ou
 
 ## What this does to a server
 
-The area around spawn stays intact because mining it is a bad deal. Roads, rails and campfire flight corridors become worth building, because the reason to travel is now measured in diamonds rather than sightseeing.
+The area around spawn stays intact because mining it is a bad deal. Roads and rails become worth building, because the reason to travel is now measured in diamonds rather than sightseeing.
 
 It also gives a shared world a shape. There is a near zone where people build, a middle zone where they mine, and a far zone worth an expedition.
 
