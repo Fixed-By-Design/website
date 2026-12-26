@@ -70,7 +70,7 @@ Une chaîne étirée au-delà de six blocs casse et tombe au sol. Casser un wago
 
 En cas de déraillement, le wagonnet sorti des rails et ceux qui le suivent passent à une traction alignée sur l’orientation et la vitesse de la locomotive. Le train garde sa formation au lieu de partir dans huit directions.
 
-Les attelages sont sauvegardés avec les wagonnets : trains et rames à l’arrêt survivent au rechargement du monde. Un passage de portail détache volontairement le train et force le chargement des chunks pour ne perdre aucun wagonnet.
+Les attelages sont sauvegardés avec les wagonnets : trains et rames à l’arrêt survivent au rechargement du monde. Ils traversent aussi les portails entiers, à condition que des rails continuent de l’autre côté.
 
 ## Le wagonnet distributeur
 
