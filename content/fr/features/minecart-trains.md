@@ -1,6 +1,6 @@
 ---
 title: "Trains de wagonnets"
-summary: "Un wagonnet à fourneau allumé attelle jusqu’à seize wagonnets derrière lui pour former un train qui suit les virages et les pentes."
+summary: "Attelez vos wagonnets avec des chaînes, accrochez un wagonnet à fourneau : il en tire jusqu’à seize dans les virages et les pentes."
 category: minecarts-trains
 pillar: transportation
 mod: minecarts-overhaul
@@ -9,7 +9,7 @@ since: "0.5.0-beta"
 order: 10
 vanilla: "Les wagonnets à fourneau roulent à demi-vitesse, perdent leur poussée, n’acceptent que charbon et charbon de bois, et écartent les autres wagonnets au lieu de les tirer. Personne ne les utilise."
 problem: "Les wagonnets déplacent un seul chargement ou un joueur à la fois. Sans attelage, construire des rails pour la logistique n’a guère d’intérêt face à une boîte de Shulker dans un coffre de l’Ender."
-solution: "Les wagonnets à fourneau deviennent des locomotives. Ils avancent avec une poussée constante, brûlent n’importe quel combustible, se ravitaillent depuis un wagonnet à coffre ou à entonnoir derrière eux et attellent jusqu’à seize remorques qui suivent exactement les rails. Les bannières distinguent les trains et les rails détecteurs les trient."
+solution: "Les wagonnets à fourneau deviennent des locomotives. Ils avancent avec une poussée constante, brûlent n’importe quel combustible, se ravitaillent depuis un wagonnet à coffre ou à entonnoir derrière eux et tirent jusqu’à seize wagonnets attelés par des chaînes, qui suivent exactement les rails. Les bannières distinguent les trains et les rails détecteurs les trient."
 tags: [minecarts, trains, furnace-minecart, coupling, transportation]
 related: [copper-rails]
 wiki: [/wiki/trains]
@@ -40,7 +40,11 @@ Il ne roule plus à demi-vitesse. Une pente le ralentit en proportion : un train
 
 ## L’attelage
 
-Une locomotive allumée ou en mouvement attelle automatiquement les wagonnets sans fourneau qu’elle touche, ou qui se trouvent à une distance de sondage de 1,5 bloc derrière le dernier wagon. Une locomotive tire jusqu’à seize wagonnets. Une locomotive ne peut pas devenir une remorque : pas de double traction.
+Un clic droit avec une chaîne sur deux wagonnets les attelle. La chaîne pend entre eux ; une hache la coupe et vous la rend. Un wagonnet accepte deux attelages, un train une seule locomotive.
+
+Les wagonnets attelés tiennent ensemble tout seuls. Poussez-en un, les autres suivent : c’est tout ce qu’il faut pour une gare de triage. Une locomotive tire les wagonnets attelés derrière elle et pousse ceux de devant, jusqu’à seize.
+
+Sur un rail d’activation alimenté, une locomotive attelle les wagonnets libres alignés derrière elle. Elle utilise des cordes au lieu de chaînes : elles ne coûtent rien et ne rendent rien.
 
 Chaque remorque suit un wagonnet de sondage invisible placé un espacement derrière le précédent. À chaque tick, elle en reprend la position, l’inclinaison, l’orientation et la vitesse. Le train suit exactement les courbes et les pentes.
 
@@ -62,15 +66,11 @@ Avec un coffre rempli de charbon derrière elle, une locomotive roule jusqu’à
 
 ## Quand le train se sépare
 
-Une remorque se détache si elle disparaît, si elle touche le sol à moins de 0,01 de vitesse horizontale, ou si son tag de train expire après 60 ticks sans actualisation par la locomotive. Tout ce qui suit se détache aussi.
+Une chaîne étirée au-delà de six blocs casse et tombe au sol. Casser un wagonnet libère les deux côtés et fait tomber ses chaînes. Une corde lâche aussi quand un wagonnet s’immobilise hors des rails.
 
 En cas de déraillement, le wagonnet sorti des rails et ceux qui le suivent passent à une traction alignée sur l’orientation et la vitesse de la locomotive. Le train garde sa formation au lieu de partir dans huit directions.
 
-Les identifiants UUID des remorques et leur ordre sont sauvegardés en NBT. L’attelage est reconstruit au premier tick après chargement. Un passage de portail détache volontairement le train et force le chargement des chunks pour ne perdre aucun wagonnet.
-
-::note
-Une corde semblable à une laisse relie les wagonnets attelés. La locomotive transmet leur liste ordonnée aux joueurs voisins toutes les 20 ticks pour maintenir un affichage correct.
-::
+Les attelages sont sauvegardés avec les wagonnets : trains et rames à l’arrêt survivent au rechargement du monde. Un passage de portail détache volontairement le train et force le chargement des chunks pour ne perdre aucun wagonnet.
 
 ## Le wagonnet distributeur
 
